@@ -21,23 +21,11 @@ menuBtn.addEventListener('click', () => {
 });
 links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
 
-// Service filters
-document.querySelectorAll('.chip').forEach(chip => {
-  chip.addEventListener('click', () => {
-    document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
-    chip.classList.add('active');
-    const f = chip.dataset.filter;
-    document.querySelectorAll('.svc').forEach(s => {
-      s.classList.toggle('hide', f !== 'all' && s.dataset.cat !== f);
-    });
-  });
-});
-
 // Reveal on scroll
 const io = new IntersectionObserver(entries => {
   entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
 }, { threshold: 0.1 });
-document.querySelectorAll('.section .card, .svc, .timeline li').forEach(el => {
+document.querySelectorAll('.section .card, .case-col, .group, .timeline > li').forEach(el => {
   el.classList.add('reveal');
   io.observe(el);
 });

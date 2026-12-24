@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>st3fn1's Portfolio</title>
-  <meta name="description" content="st3fn1: hands-on IT technician. Hardware repair, sysadmin, networking, Proxmox homelab and cybersecurity.">
+  <meta name="description" content="st3fn1: entry-level security analyst and IT technician. Vulnerability assessment, incident response, endpoint monitoring, help desk and a self-built Proxmox homelab.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖥️</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b1220'/><text x='50' y='66' font-family='monospace' font-size='52' font-weight='700' text-anchor='middle' fill='%2334d399'>&gt;_</text></svg>">
 </head>
 <body>
 
@@ -18,13 +18,13 @@
     <a href="#top" class="logo"><span class="prompt">~$</span> st3fn1</a>
     <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
     <nav class="links">
-      <a href="#about">About</a>
-      <a href="#homelab">Homelab</a>
+      <a href="#work">Case study</a>
       <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
+      <a href="#homelab">Homelab</a>
       <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-      <button class="theme-btn" aria-label="Toggle dark mode">◐</button>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+      <button class="theme-btn" aria-label="Toggle light or dark mode">◐</button>
     </nav>
   </div>
 </header>
@@ -33,181 +33,304 @@
 
   <!-- ============ HERO ============ -->
   <section class="hero wrap">
-    <p class="eyebrow mono">// field tech · sysadmin · networking · security</p>
-    <h1>Hands-on IT. <span class="accent">From the screwdriver to the hypervisor.</span></h1>
-    <p class="lead">
-      I'm <strong>st3fn1</strong>, a <strong>CompTIA A+ certified</strong> technician who repairs and upgrades hardware,
-      administers Linux, Windows and macOS systems, and runs my own homelab with <strong>Proxmox</strong>, firewalls,
-      VLANs and VPNs. Background includes a <strong>cybersecurity internship</strong> and professional computer refurbishing.
-    </p>
-    <div class="cta">
-      <a class="btn primary" href="#homelab">Tour my homelab</a>
-      <a class="btn" href="#skills">See my skills</a>
-      <a class="btn ghost" href="https://github.com/st3fn1" target="_blank" rel="noopener">GitHub ↗</a>
+    <div class="hero-text">
+      <p class="status mono"><span class="dot"></span> Open to work · Wisconsin · willing to relocate</p>
+      <h1>I find the problem, fix it, <span class="accent">and write it up.</span></h1>
+      <p class="lead">
+        Entry-level <strong>security analyst</strong> and <strong>IT technician</strong> with an associate degree in
+        IT&nbsp;– Cybersecurity. I've monitored endpoints and run vulnerability scans in a school-district internship,
+        removed a live backdoor during a full security assessment, and I run a self-built Proxmox homelab with
+        more than a dozen services every day.
+      </p>
+      <div class="roles">
+        <span>SOC / Security Analyst I</span>
+        <span>IT Support &amp; Help Desk</span>
+        <span>Junior Sysadmin</span>
+        <span>Systems Monitoring</span>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="#work">Read the case study</a>
+        <a class="btn" href="#projects">See projects</a>
+        <a class="btn ghost" href="https://github.com/st3fn1" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
     </div>
+
+    <div class="terminal" aria-hidden="true">
+      <div class="term-bar"><i></i><i></i><i></i><span class="mono">st3fn1@lab: ~</span></div>
+      <pre class="mono"><span class="p">$</span> whoami
+security analyst · it technician
+
+<span class="p">$</span> cat certs.txt
+CompTIA A+ ............ 2026
+Google Cybersecurity .. 2023
+NDG Linux Essentials .. 2023
+Docker Foundations .... 2026
+
+<span class="p">$</span> ncl --season fall-2025
+rank 657 / 7,873  <span class="ok">→ top 8%</span>
+
+<span class="p">$</span> pct list | wc -l
+<span class="ok">10+ containers running</span><span class="cursor">▍</span></pre>
+    </div>
+  </section>
+
+  <section class="wrap">
     <ul class="stats">
-      <li><b>A+</b><span>CompTIA certified</span></li>
-      <li><b>3 OSes</b><span>Linux · Windows · macOS</span></li>
-      <li><b>Proxmox</b><span>virtualization &amp; automation</span></li>
-      <li><b>Security</b><span>cybersecurity internship</span></li>
+      <li><b>92nd</b><span>percentile nationally, National Cyber League</span></li>
+      <li><b>A+</b><span>CompTIA certified, plus 3 more certs</span></li>
+      <li><b>3.6</b><span>GPA, honor roll every term</span></li>
+      <li><b>15+</b><span>self-hosted services I run and back up</span></li>
     </ul>
   </section>
 
-  <!-- ============ ABOUT ============ -->
+  <!-- ============ WHAT I BRING ============ -->
   <section id="about" class="wrap section">
-    <h2><span class="num mono">01.</span> About me</h2>
-    <div class="about-grid">
-      <div>
-        <p>I like work I can put my hands on. I've opened up laptops and desktops to replace screens, keyboards,
-        RAM, storage and other internal parts, and I've installed CPUs and upgraded servers and mini PCs.</p>
-        <p>I'm just as comfortable on the software side. I set up firewalls, split networks into VLANs, connect VPNs,
-        configure Wi-Fi, and run virtual machines on Proxmox and other hypervisors. My homelab is where I practise
-        all of this, and where I've started automating the repetitive parts.</p>
-        <p>I'm looking for a role in <strong>field technician, desktop support, or systems administration</strong> work
-        that mixes hands-on hardware and system management.</p>
+    <p class="kicker mono">01 / what I bring</p>
+    <h2>Three things I can do from day one</h2>
+    <div class="grid-3">
+      <div class="card pillar">
+        <div class="icon">🛡️</div>
+        <h3>Security operations</h3>
+        <p>Triage EDR alerts, run credentialed Nessus scans, rank findings by CVSS, and escalate by procedure. I've built detection labs with Suricata and Wazuh.</p>
+        <ul class="tags mono"><li>SentinelOne</li><li>Nessus</li><li>Wazuh</li><li>Suricata</li><li>Splunk</li><li>Wireshark</li></ul>
       </div>
-      <aside class="card">
-        <h3>Quick facts</h3>
-        <ul class="facts">
-          <li><span>Certification</span> CompTIA A+</li>
-          <li><span>Experience</span> Cybersecurity internship · Computer refurbishing</li>
-          <li><span>Platforms</span> Linux (incl. Kali), Windows, macOS</li>
-          <li><span>Looking for</span> Field tech · Desktop support · Sysadmin</li>
-          <li><span>Status</span> <span class="pill ok">Open to work</span></li>
+      <div class="card pillar">
+        <div class="icon">🧰</div>
+        <h3>IT support &amp; hardware</h3>
+        <p>Front-line help desk for students and staff, ITSM ticketing, asset tracking, and hands-on repair: diagnosing, imaging and redeploying machines.</p>
+        <ul class="tags mono"><li>Cherwell ITSM</li><li>Lansweeper</li><li>Active Directory</li><li>Windows imaging</li><li>Hardware repair</li></ul>
+      </div>
+      <div class="card pillar">
+        <div class="icon">🖥️</div>
+        <h3>Infrastructure</h3>
+        <p>Proxmox, Linux and Docker at home: DNS, monitoring, segmentation, nightly backups with retention, and automated daily health reports.</p>
+        <ul class="tags mono"><li>Proxmox VE</li><li>Linux</li><li>Docker</li><li>VLANs</li><li>Firewalls</li><li>Python</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CASE STUDY ============ -->
+  <section id="work" class="wrap section">
+    <p class="kicker mono">02 / featured case study</p>
+    <h2>Full security assessment of a small-business network</h2>
+    <p class="sub">An eight-week capstone engagement on a lab network built to look like a real company: a firewall, a
+    domain controller, a public web server and three workstations. I was the analyst from start to finish and wrote the
+    final report and board presentation.</p>
+
+    <div class="case">
+      <div class="case-col">
+        <h4 class="mono label">What I found</h4>
+        <ul class="findings">
+          <li><b class="sev crit">Critical</b> An <strong>active backdoor</strong> on a Windows 11 workstation, disguised as a "Bluetooth" service, with hidden remote access and Defender switched off.</li>
+          <li><b class="sev crit">Critical</b> Windows and .NET months behind on patches, including <strong>CVSS 9.8</strong> remote-takeover flaws.</li>
+          <li><b class="sev high">High</b> An outdated Apache web server with five confirmed high-severity CVEs.</li>
+          <li><b class="sev med">Design</b> No DMZ, no MFA, and cleartext FTP on the domain controller.</li>
         </ul>
-      </aside>
+      </div>
+      <div class="case-col">
+        <h4 class="mono label">What I changed</h4>
+        <table class="ba">
+          <thead><tr><th>Area</th><th>Before</th><th>After</th></tr></thead>
+          <tbody>
+            <tr><td>Network</td><td>Web server next to internal hosts</td><td>Isolated DMZ on OPNsense</td></tr>
+            <tr><td>Admin access</td><td>Password only</td><td>SSH key + password + MFA</td></tr>
+            <tr><td>Accounts</td><td>Default policy</td><td>NIST 800-63B policy, lockout, audit logs</td></tr>
+            <tr><td>File shares</td><td>One open share</td><td>Six shares, group-scoped</td></tr>
+            <tr><td>Malware</td><td>Backdoor, Defender off</td><td>Removed, Defender restored, creds reset</td></tr>
+            <tr><td>Services</td><td>Cleartext FTP</td><td>FTP off, SFTP in its place</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <ul class="tags mono spaced"><li>nmap</li><li>Nessus (credentialed)</li><li>OPNsense</li><li>Windows Server 2025</li><li>Active Directory</li><li>Ubuntu 24.04</li><li>VirusTotal</li><li>Incident response</li><li>Technical reporting</li></ul>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="wrap section">
+    <p class="kicker mono">03 / projects &amp; competitions</p>
+    <h2>More things I've built and broken</h2>
+    <div class="grid-3">
+      <article class="card project">
+        <p class="tag mono">competition</p>
+        <h3>National Cyber League, Fall 2025</h3>
+        <p>Ranked <strong>657 of 7,873</strong> (92nd percentile) in the individual game, with top-percentile results in cryptography, OSINT and log analysis.</p>
+        <ul class="tags mono"><li>CTF</li><li>Forensics</li><li>Traffic analysis</li></ul>
+      </article>
+      <article class="card project">
+        <p class="tag mono">detection lab</p>
+        <h3>Network &amp; host detection</h3>
+        <p>Set up and tuned Suricata IDS with EveBox (custom rules, thresholds, packet analysis) and a Wazuh SIEM for endpoint alerts and investigations.</p>
+        <ul class="tags mono"><li>Suricata</li><li>EveBox</li><li>Wazuh</li></ul>
+      </article>
+      <article class="card project">
+        <p class="tag mono">appsec</p>
+        <h3>Hardening a vulnerable web app</h3>
+        <p>Built a PHP/MySQL storefront, then secured it against XSS, SQL injection and broken authentication.</p>
+        <ul class="tags mono"><li>PHP</li><li>MySQL</li><li>OWASP Top 10</li></ul>
+      </article>
+      <article class="card project">
+        <p class="tag mono">automation</p>
+        <h3>Python log tooling</h3>
+        <p>Scripts that parse logs and SIEM JSON output into something a person can act on, so alerts take less time to review.</p>
+        <ul class="tags mono"><li>Python</li><li>JSON</li><li>Log analysis</li></ul>
+      </article>
+      <article class="card project">
+        <p class="tag mono">open source · dns</p>
+        <h3>SoundCloud DNS blocklist</h3>
+        <p>A public blocklist of SoundCloud and ad-network domains that I maintain. It works with any network-wide DNS filter, such as Technitium, AdGuard Home or Pi-hole.</p>
+        <ul class="tags mono"><li>DNS</li><li>Blocklists</li><li>Git</li></ul>
+        <a class="more" href="https://github.com/st3fn1/soundcloud-blocklist" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </article>
+      <article class="card project">
+        <p class="tag mono">ops automation</p>
+        <h3>Automated daily health checks</h3>
+        <p>An AI-assisted check runs on my server every morning. It writes a status report and emails me only when something needs attention, using a read-only API token and permission guardrails.</p>
+        <ul class="tags mono"><li>Proxmox API</li><li>Cron</li><li>Least privilege</li></ul>
+      </article>
     </div>
   </section>
 
   <!-- ============ HOMELAB ============ -->
   <section id="homelab" class="wrap section">
-    <h2><span class="num mono">02.</span> The homelab</h2>
-    <p class="sub">My own network and servers, where I build, break and fix the same kinds of systems businesses run.</p>
+    <p class="kicker mono">04 / the homelab</p>
+    <h2>A small production environment I run myself</h2>
+    <p class="sub">A single Proxmox server runs every service in its own container. If it breaks, I'm the one who gets
+    paged, so I treat it like production: monitoring, backups and written notes. Addresses and device names are left off on purpose.</p>
 
-    <figure class="card diagram">
-      <svg viewBox="0 0 860 420" role="img" aria-label="Homelab network layout: internet to firewall to switch, then servers, Wi-Fi and segmented VLANs">
-        <g class="link">
-          <line x1="430" y1="62" x2="430" y2="110"/>
-          <line x1="430" y1="160" x2="430" y2="200"/>
-          <line x1="430" y1="250" x2="140" y2="300"/>
-          <line x1="430" y1="250" x2="330" y2="300"/>
-          <line x1="430" y1="250" x2="530" y2="300"/>
-          <line x1="430" y1="250" x2="720" y2="300"/>
-          <line x1="560" y1="135" x2="690" y2="135" class="dash"/>
-        </g>
-        <g class="node wan"><rect x="350" y="20" width="160" height="42" rx="8"/><text x="430" y="46">Internet</text></g>
-        <g class="node fw"><rect x="300" y="110" width="260" height="50" rx="8"/><text x="430" y="132">Firewall / Router</text><text x="430" y="150" class="small">rules · NAT · VPN endpoint</text></g>
-        <g class="node wan"><rect x="690" y="113" width="140" height="44" rx="8"/><text x="760" y="140" class="small">Remote VPN client</text></g>
-        <g class="node sw"><rect x="310" y="200" width="240" height="50" rx="8"/><text x="430" y="222">Managed Switch</text><text x="430" y="240" class="small">VLAN-tagged trunk ports</text></g>
-        <g class="node pve"><rect x="40" y="300" width="200" height="80" rx="8"/><text x="140" y="324">Proxmox Host</text><text x="140" y="344" class="small">VMs + containers</text><text x="140" y="362" class="small">automated tasks</text></g>
-        <g class="node"><rect x="260" y="300" width="160" height="80" rx="8"/><text x="340" y="324">Mini PCs</text><text x="340" y="344" class="small">Linux / Windows</text><text x="340" y="362" class="small">test machines</text></g>
-        <g class="node"><rect x="440" y="300" width="160" height="80" rx="8"/><text x="520" y="324">Security VLAN</text><text x="520" y="344" class="small">Kali Linux</text><text x="520" y="362" class="small">isolated testing</text></g>
-        <g class="node"><rect x="620" y="300" width="200" height="80" rx="8"/><text x="720" y="324">Wi-Fi Access</text><text x="720" y="344" class="small">separate SSIDs</text><text x="720" y="362" class="small">mapped to VLANs</text></g>
-        <text x="430" y="408" class="small">Traffic between VLANs is filtered at the firewall</text>
-      </svg>
-      <figcaption>Simplified layout of my lab. Specific addresses and device names are left out on purpose.</figcaption>
-    </figure>
+    <div class="lab">
+      <div class="lab-diagram card" aria-label="Homelab layout: internet, router, managed switch, Proxmox host with containers">
+        <div class="tier"><span class="node wan">Internet</span></div>
+        <div class="wire"></div>
+        <div class="tier"><span class="node">Router · firewall · QoS</span></div>
+        <div class="wire"></div>
+        <div class="tier"><span class="node">Managed switch · VLANs</span></div>
+        <div class="wire"></div>
+        <div class="host">
+          <p class="mono host-title">Proxmox VE host · 32 GB · NVMe + backup drives</p>
+          <div class="guests">
+            <span>DNS</span><span>Docker</span><span>Monitoring</span><span>Media</span><span>Apps</span><span>VM</span>
+          </div>
+        </div>
+      </div>
 
-    <h3 class="h3">Self-hosted services</h3>
-    <p class="sub">Every service runs in a Docker container, managed through Portainer for quick deployment and easy maintenance.</p>
-    <div class="services">
-      <div class="svc"><b>Portainer</b><span>Docker container management</span></div>
-      <div class="svc"><b>AdGuard Home</b><span>Network-wide DNS filtering</span></div>
-      <div class="svc"><b>NetAlertX</b><span>Real-time device monitoring &amp; change alerts</span></div>
-      <div class="svc"><b>Glances</b><span>CPU, RAM &amp; system health monitoring</span></div>
-      <div class="svc"><b>Heimdall</b><span>Dashboard for all services in one view</span></div>
-      <div class="svc"><b>FileBrowser</b><span>Web-based file management</span></div>
-      <div class="svc"><b>KeeWeb</b><span>Self-hosted password manager</span></div>
-      <div class="svc"><b>Watchtower</b><span>Automatic container updates</span></div>
-      <div class="svc"><b>Speedtest Tracker</b><span>Scheduled logging of connection performance</span></div>
+      <div class="lab-groups">
+        <div class="group"><h4>Network &amp; security</h4><p>Technitium DNS with network-wide filtering · NetAlertX for new-device alerts · encrypted remote access · QoS rules</p></div>
+        <div class="group"><h4>Monitoring</h4><p>Uptime Kuma checks every service every minute · Glances · a topology map · speed history</p></div>
+        <div class="group"><h4>Self-hosted apps</h4><p>Portainer · Heimdall · SearXNG · Stirling-PDF · Jellyfin · Navidrome · Reactive Resume</p></div>
+        <div class="group"><h4>Backups</h4><p>Every guest backed up nightly, copied to a second drive, kept 7 daily + 4 weekly, failure alerts by email</p></div>
+      </div>
     </div>
 
-    <h3 class="h3">What I do in the lab</h3>
-    <div class="grid-2">
-      <div class="card lesson"><h4>🖥️ Virtualization with Proxmox</h4><p>Create and manage virtual machines and containers on Proxmox, and work with other hypervisors. I've automated routine Proxmox tasks so they don't have to be done by hand.</p></div>
-      <div class="card lesson"><h4>🔐 Firewall &amp; network segmentation</h4><p>Configure firewall rules and separate the network into VLANs, so devices only reach what they need to.</p></div>
-      <div class="card lesson"><h4>🌐 VPN &amp; Wi-Fi</h4><p>Connect and configure VPNs for secure remote access, and set up Wi-Fi networks mapped to the right VLANs.</p></div>
-      <div class="card lesson"><h4>🛡️ Security testing</h4><p>Use Kali Linux in an isolated environment to learn how systems are attacked and how to defend them.</p></div>
-      <div class="card lesson"><h4>🔧 Hardware builds &amp; upgrades</h4><p>Install CPUs and RAM, upgrade and fix storage, and keep servers and mini PCs running.</p></div>
-      <div class="card lesson"><h4>🚫 DNS filtering</h4><p>Run AdGuard Home for network-wide DNS filtering, and maintain my own public blocklist. See <a href="#projects">Projects</a>.</p></div>
-    </div>
-  </section>
-
-  <!-- ============ PROJECTS ============ -->
-  <section id="projects" class="wrap section">
-    <h2><span class="num mono">03.</span> Projects</h2>
-    <p class="sub">Public work on GitHub. More coming soon.</p>
-    <div class="grid-2">
-      <article class="card project">
-        <p class="tag mono">dns · networking</p>
-        <h4>SoundCloud DNS blocklist</h4>
-        <p>A DNS blocklist for SoundCloud domains, for use with network-wide DNS filters, to block the service
-        across every device on a network without touching each device.</p>
-        <ul class="stack mono"><li>DNS</li><li>Network filtering</li><li>Blocklists</li></ul>
-        <a href="https://github.com/st3fn1/soundcloud-blocklist" target="_blank" rel="noopener">View on GitHub ↗</a>
-      </article>
-      <article class="card project">
-        <p class="tag mono">automation · virtualization</p>
-        <h4>Proxmox automation</h4>
-        <p>Automating routine tasks in my Proxmox homelab to cut out repetitive manual work.</p>
-        <ul class="stack mono"><li>Proxmox</li><li>Linux</li><li>Automation</li></ul>
-        <a href="#homelab">See the homelab ↑</a>
-      </article>
-    </div>
-  </section>
-
-  <!-- ============ SKILLS ============ -->
-  <section id="skills" class="wrap section">
-    <h2><span class="num mono">04.</span> Skills</h2>
-    <div class="grid-3 skills">
-      <div class="card"><h4>Hardware</h4><ul class="stack mono"><li>CPU install</li><li>RAM upgrades</li><li>Storage repair &amp; upgrades</li><li>Laptop screens</li><li>Keyboards</li><li>Internal components</li><li>Servers</li><li>Mini PCs</li></ul></div>
-      <div class="card"><h4>Networking</h4><ul class="stack mono"><li>Firewalls</li><li>VLANs</li><li>VPN</li><li>Wi-Fi setup</li><li>Switches</li><li>DNS filtering</li></ul></div>
-      <div class="card"><h4>Systems</h4><ul class="stack mono"><li>Linux</li><li>Kali Linux</li><li>Windows</li><li>macOS</li><li>Proxmox</li><li>Other hypervisors</li></ul></div>
-      <div class="card"><h4>Security</h4><ul class="stack mono"><li>Cybersecurity fundamentals</li><li>Network segmentation</li><li>Kali tooling</li></ul></div>
-      <div class="card"><h4>Automation &amp; containers</h4><ul class="stack mono"><li>Proxmox automation</li><li>Docker</li><li>Portainer</li><li>Watchtower</li><li>Git / GitHub</li></ul></div>
-      <div class="card"><h4>Field work</h4><ul class="stack mono"><li>Installing systems</li><li>Diagnosing &amp; repair</li><li>Refurbishing</li><li>Connecting equipment</li></ul></div>
+    <h3 class="h3">Lessons learned the hard way</h3>
+    <div class="grid-3 lessons">
+      <div class="card lesson"><h4>Docker inside LXC isn't always enough</h4><p>A monitoring tool kept failing on missing capabilities when nested. I moved it to a full VM and now keep one for anything picky.</p></div>
+      <div class="card lesson"><h4>"Installed" doesn't mean "running"</h4><p>Install scripts can report success after hitting an API rate limit. I check every new service from inside its container before I trust it.</p></div>
+      <div class="card lesson"><h4>Check the service, not the ping</h4><p>Health checks hit each service over HTTP on its real port, because a host can answer ping while the app on it is down.</p></div>
     </div>
   </section>
 
   <!-- ============ EXPERIENCE ============ -->
   <section id="experience" class="wrap section">
-    <h2><span class="num mono">05.</span> Experience</h2>
+    <p class="kicker mono">05 / experience</p>
+    <h2>Where I've done the work</h2>
     <ol class="timeline">
       <li>
-        <p class="when mono">Internship</p>
-        <h4>Cybersecurity Intern</h4>
-        <p>Hands-on exposure to security tools, practices and how organisations protect their systems.</p>
+        <p class="when mono">2026 · internship</p>
+        <h3>IT / Cybersecurity Intern <span class="org">· large urban public school district</span></h3>
+        <ul>
+          <li>Monitored endpoint alerts in SentinelOne and escalated incidents by documented procedure</li>
+          <li>Ran Nessus vulnerability scans and helped prioritize fixes by severity</li>
+          <li>Tracked hardware and software across the network in Lansweeper, flagging outdated or unauthorized installs</li>
+          <li>Took tickets from open to close in Cherwell ITSM and verified equipment shipped to remote staff</li>
+        </ul>
       </li>
       <li>
-        <p class="when mono">Hardware</p>
-        <h4>Computer Refurbishing Technician</h4>
-        <p>Diagnosed and refurbished computers: replaced screens, keyboards and other internal hardware to bring machines back to working condition.</p>
+        <p class="when mono">2026</p>
+        <h3>Computer Refurbisher <span class="org">· e-waste &amp; digital-access nonprofit</span></h3>
+        <ul>
+          <li>Diagnosed and repaired hardware faults through component-level testing</li>
+          <li>Imaged and configured donated machines to spec so each unit came out the same</li>
+        </ul>
       </li>
       <li>
-        <p class="when mono">Ongoing</p>
-        <h4>Homelab, self-directed</h4>
-        <p>Built and run a home network and Proxmox environment with a firewall, VLANs, VPN, Wi-Fi and automation.</p>
+        <p class="when mono">2023 – now</p>
+        <h3>Homelab Administrator <span class="org">· self-directed</span></h3>
+        <ul>
+          <li>Built and run a Proxmox environment of 10+ containers and VMs with DNS, monitoring and backups</li>
+          <li>Moved from Pi-hole to AdGuard Home to Technitium DNS as the network grew</li>
+        </ul>
+      </li>
+      <li>
+        <p class="when mono">2021 – 2022</p>
+        <h3>IT Help Desk Technician <span class="org">· high school, school district IT</span></h3>
+        <ul>
+          <li>First-level support for students, teachers and staff: computers, printers, projectors and classroom tech</li>
+          <li>Password resets, access requests, and escalating complex issues to senior IT staff</li>
+        </ul>
       </li>
     </ol>
-    <h3 class="h3">Certifications</h3>
-    <ul class="certs">
-      <li class="card"><b>CompTIA A+</b><span>Certified</span></li>
-    </ul>
+
+    <div class="card offjob">
+      <h3>Off the IT clock</h3>
+      <p>I've also worked delivery, rideshare, event security and retail freight since 2020. Those jobs taught me how to show up and how to deal with customers:</p>
+      <ul class="mini-stats">
+        <li><b>4.98★</b><span>rideshare rating, Pro tier</span></li>
+        <li><b>3,000+</b><span>deliveries completed</span></li>
+        <li><b>100%</b><span>on-time weeks on 150–200-stop routes</span></li>
+        <li><b>10,000+</b><span>guests a day screened at a major festival</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="wrap section">
+    <p class="kicker mono">06 / skills &amp; tools</p>
+    <h2>Toolbox</h2>
+    <div class="skills">
+      <div class="skill-row"><h4>Security</h4><ul class="tags mono"><li>SentinelOne (EDR)</li><li>Nessus</li><li>Wazuh</li><li>Splunk</li><li>Suricata</li><li>Wireshark</li><li>nmap</li><li>Kali Linux</li><li>OSINT</li><li>Incident response</li><li>Vulnerability management</li></ul></div>
+      <div class="skill-row"><h4>IT support</h4><ul class="tags mono"><li>Cherwell ITSM</li><li>Lansweeper</li><li>Active Directory</li><li>Windows imaging</li><li>Hardware repair</li><li>Asset management</li></ul></div>
+      <div class="skill-row"><h4>Systems</h4><ul class="tags mono"><li>Proxmox VE</li><li>Linux / Ubuntu</li><li>Windows Server</li><li>Windows 10/11</li><li>macOS</li><li>Docker / Compose</li><li>Portainer</li></ul></div>
+      <div class="skill-row"><h4>Networking</h4><ul class="tags mono"><li>TCP/IP</li><li>VLANs</li><li>Firewalls / OPNsense</li><li>DNS</li><li>VPN</li><li>Wireless security</li></ul></div>
+      <div class="skill-row"><h4>Monitoring &amp; code</h4><ul class="tags mono"><li>Uptime Kuma</li><li>Grafana</li><li>InfluxDB</li><li>Python</li><li>SQL</li><li>Bash</li><li>Git</li></ul></div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section id="education" class="wrap section">
+    <p class="kicker mono">07 / education &amp; certifications</p>
+    <h2>Credentials</h2>
+    <div class="grid-2">
+      <div class="card edu">
+        <h3>Associate degree, IT – Cybersecurity Specialist</h3>
+        <p class="org">Waukesha County Technical College · 2024 – 2026</p>
+        <p>GPA 3.6, honor roll every term. Coursework in network security, detection and response, risk management, digital forensics, and automating security tasks with Python.</p>
+        <p class="org small">Also: one semester of IT / Cybersecurity at UW–La Crosse (2022). Member, National Cybersecurity Student Association.</p>
+      </div>
+      <ul class="certs">
+        <li class="card"><b>CompTIA A+</b><span>CompTIA · 2026</span></li>
+        <li class="card"><b>Google Cybersecurity Professional Certificate</b><span>Google · 2023</span></li>
+        <li class="card"><b>NDG Linux Essentials</b><span>Cisco Networking Academy · 2023</span></li>
+        <li class="card"><b>Docker Foundations Professional</b><span>LinkedIn Learning · 2026</span></li>
+      </ul>
+    </div>
   </section>
 
   <!-- ============ CONTACT ============ -->
   <section id="contact" class="wrap section contact">
-    <h2><span class="num mono">06.</span> Let's talk</h2>
-    <p class="sub">I'm actively looking for my next role. Reach out on GitHub and I'll share my full résumé directly.</p>
-    <div class="cta">
-      <a class="btn primary" href="https://github.com/st3fn1" target="_blank" rel="noopener">GitHub ↗</a>
+    <div class="card contact-card">
+      <p class="kicker mono">08 / contact</p>
+      <h2>Hiring for security or IT?</h2>
+      <p class="sub">I'm available now and willing to relocate. Reach out on GitHub and I'll send my full résumé and references directly.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/st3fn1" target="_blank" rel="noopener">Contact me on GitHub ↗</a>
+      </div>
     </div>
   </section>
 
 </main>
 
 <footer class="wrap footer mono">
-  <p>© <span id="year"></span> st3fn1 · Hosted on GitHub Pages</p>
+  <p>© <span id="year"></span> st3fn1 · Plain HTML &amp; CSS on GitHub Pages</p>
 </footer>
 
 <script src="script.js"></script>
